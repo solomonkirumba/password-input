@@ -1,9 +1,23 @@
-// Code SubmitButton Component Here
+// SubmitButton component
 
-function SubmitButton (){
-    return(
-        <></>
-    )
+function SubmitButton() {
+
+  function handleEnter() {
+    console.log("Mouse Entering")
+  }
+
+  function handleLeave() {
+    console.log("Mouse Exiting")
+  }
+
+  return (
+    <button
+      onMouseEnter={handleEnter}
+      onMouseLeave={handleLeave}
+    >
+      Submit Password
+    </button>
+  )
 }
 
-export default SubmitButton;
+export default SubmitButton
